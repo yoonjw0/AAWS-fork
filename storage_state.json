@@ -1,0 +1,20 @@
+{
+    "cookies": [
+        {
+            "name": "session",
+            "value": "eyJjc3JmX3Rva2VuIjoiQUVlTmltc0l5WlhHV0pxTWxTenZEVWFCY3J0d2ZQTEtSYnhqa0hDdW9nbk9wVEZZUVZoZCIsInVzZXJuYW1lIjoiXHVhZTQwXHVkNjE1XHVjNmIxIn0.ajompw.m5YwncjaiNtiLfi0bvJJDqMKXxE",
+            "domain": "quotes.toscrape.com",
+            "path": "/",
+            "expires": -1,
+            "size": 177,
+            "httpOnly": true,
+            "secure": false,
+            "session": true,
+            "sameSite": "Lax",
+            "priority": "Medium",
+            "sourceScheme": "NonSecure",
+            "sourcePort": 80
+        }
+    ],
+    "origins": []
+}
